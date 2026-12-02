@@ -4,6 +4,15 @@ All notable changes to this project are documented here. The project
 follows [Semantic Versioning](https://semver.org); until v1.0.0 the API may
 change between minor versions and previews.
 
+## Unreleased
+
+### Changed
+
+- Built on `github.com/modelcontextprotocol/go-sdk` v1.9.0 (was v1.8.0).
+  Bearer challenges on `401`/`403` now carry `error="invalid_token"` or
+  `error="insufficient_scope"`, and an expired token is rejected with `401`
+  even when it also lacks the required scopes.
+
 ## [v0.1.0-rc.1] — Release Candidate 1
 
 Fixes from the pre-release review. The API is now frozen for v0.1: until
